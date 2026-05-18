@@ -1,0 +1,30 @@
+# Android Studio / Gradle local state
+.gradle/
+.idea/
+.kotlin/
+build/
+*/build/
+
+# Local SDK path and machine-specific config
+local.properties
+
+# Generated outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs and OS/editor noise
+*.log
+.DS_Store
+Thumbs.db
+
+# Codex/agent workspace metadata
+.agents/
+.codex/
+
+# Local Git metadata workaround for this sandbox's read-only .git mount
+.gitrepo/
